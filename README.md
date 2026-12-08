@@ -58,7 +58,7 @@ Since Hive is built with pure web technologies, no build tools or package instal
 
 Clone the repository:
 
-git clone https://github.com/your-username/hive.git
+git clone https://github.com/your-username/hive.git](https://github.com/nedaloo/social-media-web-.git
 
 
 
